@@ -173,6 +173,11 @@ cv:
         date: 2026-10
         icon: fa-solid fa-certificate
 
+      - name: "Curso completo Claude: Chat, Claude Cowork, Code y más"
+        issuer: Udemy (Telefónica)
+        date: 2026-08
+        icon: fa-solid fa-certificate
+
       - name: "Curso Make: Aprende a Automatizar Procesos Sin Programar"
         issuer: Udemy (Telefónica)
         date: 2026-10
@@ -258,4 +263,3 @@ cv:
         fluency: Nativo
       - language: Inglés
         fluency: Intermedio-avanzado
-
